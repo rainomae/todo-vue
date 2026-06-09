@@ -1,0 +1,6 @@
+services:
+  web:
+    build: .
+    container_name: todo-vue
+    ports:
+      - "83:80"
